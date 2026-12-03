@@ -20,7 +20,8 @@
     "node": ">=18.3.0"
   },
   "scripts": {
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "prepublishOnly": "node scripts/prepublish-check.mjs"
   },
   "keywords": [
     "ai",
